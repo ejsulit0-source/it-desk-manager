@@ -1,0 +1,29 @@
+
+# Database connection and private credentials
+.env
+config.local.php
+db_connect.php
+
+# Database backups and SQL files
+*.sql
+*.sql.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Visual Studio temporary files
+.vs/
+
+# VS Code workspace settings
+.vscode/
+
+# Test connection file
+test_connection.php
+
+# Uploaded files
+/uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db
